@@ -6,6 +6,12 @@ untouched; the patch produces a separate `opencode-cc.exe`.
 > Unofficial community patch. Not affiliated with OpenCode or Anthropic.
 > Target version: **OpenCode 2.6.1** (`@opencode/cli-windows-x64`).
 
+## Screenshot
+
+![opencode-cc session with a sample conversation](docs/screenshot.png)
+
+*Sample session with fictional data.*
+
 ## Features
 
 - **User messages** — grey strip with a `❯` marker; attachments listed below (`⎿  [Image 1]`)
