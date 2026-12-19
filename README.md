@@ -26,6 +26,9 @@ untouched; the patch produces a separate `opencode-cc.exe`.
 
 ## Install / re-patch after an update
 
+First make sure the stock install is exactly 2.6.1 (the patch patterns are
+version-specific): `npm i -g @opencode/cli@2.6.1`
+
 Close any running `opencode-cc` windows first, then:
 
 ```sh
